@@ -1,0 +1,15 @@
+numpy
+pandas
+scipy
+matplotlib
+seaborn
+scikit-learn
+lightgbm
+tensorflow
+keras
+onnx
+onnxruntime
+tf2onnx
+joblib
+tqdm
+
